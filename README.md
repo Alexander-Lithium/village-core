@@ -1,6 +1,6 @@
 # Village Core v1.0.1: AI-filled lookup tables for believable villagers
 
-This is the engine, data and complete reproduction package for the paper *Teaching NPCs to Think Once: AI-Filled Lookup Tables for Believable Villagers* by Alexander Lithium (2026), archived at 10.5281/zenodo.24621254. Contact: prosopon.dynamics@protonmail.com
+This is the engine, data and complete reproduction package for the paper *Teaching NPCs to Think Once: AI-Filled Lookup Tables for Believable Villagers* by Alexander Lithium (2026), archived at doi.org/10.5281/zenodo.24621254. Contact: prosopon.dynamics@protonmail.com
 
 An AI model fills small tables of everyday psychology **once**. Villagers then look up every choice in those tables, with **no AI running during play**. Each villager has a personality, three beliefs and relationships. What happens to it changes its beliefs, and its beliefs change how it acts. The engine is deterministic: the same tables and seed always give the same village, down to the last decision.
 
